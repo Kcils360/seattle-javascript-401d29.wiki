@@ -1,0 +1,1 @@
+3/21/19 The topic for todays reading was buffers, but honestly, I chased a rabbit down the hole of .... TYPED ARRAYS!!!! Coming from C#, this makes me very happy. Honestly, I will probably be incorporating typed arrays wherever I can now, just because I LIKE IT. and I CAN.
