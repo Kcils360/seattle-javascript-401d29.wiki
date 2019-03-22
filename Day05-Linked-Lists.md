@@ -1,0 +1,1 @@
+Something I need to remember when dealing with doubly linked lists is the order of operations when add/removing nodes from a LL.  I don't want to lose my references to each node during a wb interview and have to rewrite my stuff in the middle of my algo.
