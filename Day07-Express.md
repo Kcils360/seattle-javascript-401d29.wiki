@@ -1,0 +1,1 @@
+Status codes are returned with the response to the client from the server.  A response will always contain a status code telling the client if everything was okay, or various reasons why it's not okay.  Our job as developers is to handle each response accordingly in order to give the user a seamless and pleasant experience.
