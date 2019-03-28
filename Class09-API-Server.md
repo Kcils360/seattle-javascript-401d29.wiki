@@ -1,0 +1,1 @@
+Today seems to be about routing.  What I could glean from the reading is that routers redirect to the appropriate path.  In the case of HTML routers, it would send the user to the appropriate page in the website.  Eg. from index, if the desired path is /contact, the router would be listening for /contact and send out the path to the server to fetch the contact.html page.
