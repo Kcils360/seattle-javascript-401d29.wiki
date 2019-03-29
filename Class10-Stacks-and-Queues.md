@@ -1,0 +1,3 @@
+Today's reading was about Stacks and Queues.  The two structures are similar in that they both implement Nodes to store values and the reference to the next node in the structure.  Also similarly, there is no way to traverse the entire structure in order to "see" what's in it, however Stacks allow you to "peek" at the next Node behind the top.
+
+The biggest defining difference between the two is how they behave.  Stacks follow a principle defined as First-in-Last-out or FILO.  The inverse is Last-in-First-out or LIFO.  Whereas Queues are the opposite.  First-in-First-out or FIFO.  This inverse is Last-in-Last-out or LILO.  This difference makes each one powerful in their own way and there are tons of cases where one will be a better structure to use than the other.
