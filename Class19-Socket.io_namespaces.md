@@ -1,0 +1,1 @@
+Todays reading was about namespaces and rooms inside socket.io.  We went over this in class a little bit yesterday, so this was a good little refresher.  John made the analogy of Slack.  Namespaces, channels, rooms, private chat, this is all socket.io capabilities and I think that will help when it comes time to code it out for our midterm project.
