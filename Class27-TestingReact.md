@@ -1,0 +1,1 @@
+Today's reading was about testing React.  We have to import a package called Enzyme, and what I took away was the Cheeriowrapper.  
