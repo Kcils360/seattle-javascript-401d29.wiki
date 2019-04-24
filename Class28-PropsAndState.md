@@ -1,0 +1,1 @@
+Today's reading was mostly about state in React.  I read about how handling forms/textAreas/selects are all pretty much the same in react.  The element kind of keeps track of its own state and when the button is pressed, state is updated in React.  Neat!
