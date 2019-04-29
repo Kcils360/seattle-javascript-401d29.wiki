@@ -1,0 +1,3 @@
+Oh my gosh, today's reading was so long.  I didn't get t chance to finish it all.  
+
+The topic was an introduction to Redux.  What I can glean from what I read is that Redux is a vault that stores the state of the app, and can only be accessed by reducers.  I'm looking forward to class today, I'd like to get my hands on working with Redux, I'm already excited to move state out of the class itself and put it in one central location.  I'll be interested to see how forms fit in with Redux.
