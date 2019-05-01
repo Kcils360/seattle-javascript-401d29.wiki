@@ -1,0 +1,1 @@
+Today's reading was about Redux Thunk.  Thunk is a programming concept in which you use a function to delay the valuation or calculation of an operation.  We use this in Redux to delay actions until all the data from an api call is returned.  That seems pretty handy!
