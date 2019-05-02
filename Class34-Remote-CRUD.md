@@ -1,0 +1,3 @@
+Today's reading was pretty sparce, it was a small section from the Redux tutorial, creating Reddit.  
+
+I learned a little about "cross-fetch" which, looks a lot like the Interfaces we created ASYNC INN in .NET.  It creates a library of functions that call actions based on the reducers in the Store.  This makes everything more modular and re-usable, which is nice, because now the action isn't dependant on the reducer.  You can replace the reducer without having to re-write your action creator. Neat!
