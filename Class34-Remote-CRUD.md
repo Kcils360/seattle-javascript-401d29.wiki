@@ -62,7 +62,7 @@ export function fetchPostsIfNeeded(subreddit) {
   }
 }
 `
-
+GitHub Markdown sucks and apparently can't determine what is code.
 
 `From Async Inn:
 
