@@ -66,8 +66,8 @@ export function fetchPostsIfNeeded(subreddit) {
 From Async Inn:
 
 `
-    public class HotelService : IHotel
-    {
+        public class HotelService : IHotel
+        {
         private AsyncInnDbContext _context;
 
         public HotelService(AsyncInnDbContext context)
