@@ -4,72 +4,72 @@ I learned a little about "cross-fetch" which, looks a lot like the Repository De
 
 From the reading:
 
-` export function selectSubreddit(subreddit) {
-  return {
-    type: SELECT_SUBREDDIT,
-    subreddit
-  }
-}
-
-export function invalidateSubreddit(subreddit) {
-  return {
-    type: INVALIDATE_SUBREDDIT,
-    subreddit
-  }
-}
-
-function requestPosts(subreddit) {
-  return {
-    type: REQUEST_POSTS,
-    subreddit
-  }
-}
-
-function receivePosts(subreddit, json) {
-  return {
-    type: RECEIVE_POSTS,
-    subreddit,
-    posts: json.data.children.map(child => child.data),
-    receivedAt: Date.now()
-  }
-}
-
-function fetchPosts(subreddit) {
-  return dispatch => {
-    dispatch(requestPosts(subreddit))
-    return fetch(`https://www.reddit.com/r/${subreddit}.json`)
-      .then(response => response.json())
-      .then(json => dispatch(receivePosts(subreddit, json)))
-  }
-}
-
-function shouldFetchPosts(state, subreddit) {
-  const posts = state.postsBySubreddit[subreddit]
-  if (!posts) {
-    return true
-  } else if (posts.isFetching) {
-    return false
-  } else {
-    return posts.didInvalidate
-  }
-}
-
-export function fetchPostsIfNeeded(subreddit) {
-  return (dispatch, getState) => {
-    if (shouldFetchPosts(getState(), subreddit)) {
-      return dispatch(fetchPosts(subreddit))
+`    export function selectSubreddit(subreddit) {
+     return {
+      type: SELECT_SUBREDDIT,
+      subreddit
+      }
     }
-  }
-}
+
+    export function invalidateSubreddit(subreddit) {
+    return {
+      type: INVALIDATE_SUBREDDIT,
+      subreddit
+      }
+    }
+
+    function requestPosts(subreddit) {
+      return {
+       type: REQUEST_POSTS,
+       subreddit
+       }
+    }
+
+    function receivePosts(subreddit, json) {
+     return {
+       type: RECEIVE_POSTS,
+       subreddit,
+       posts: json.data.children.map(child => child.data),
+       receivedAt: Date.now()
+       }
+    }
+
+    function fetchPosts(subreddit) {
+      return dispatch => {
+        dispatch(requestPosts(subreddit))
+        return fetch(`https://www.reddit.com/r/${subreddit}.json`)
+         .then(response => response.json())
+         .then(json => dispatch(receivePosts(subreddit, json)))
+        }
+    }
+
+     function shouldFetchPosts(state, subreddit) {
+       const posts = state.postsBySubreddit[subreddit]
+       if (!posts) {
+         return true
+       } else if (posts.isFetching) {
+         return false
+       } else {
+         return posts.didInvalidate
+      }
+    }
+
+    export function fetchPostsIfNeeded(subreddit) {
+      return (dispatch, getState) => {
+        if (shouldFetchPosts(getState(), subreddit)) {
+          return dispatch(fetchPosts(subreddit))
+        }
+      }
+    }
 `
 
 GitHub Markdown sucks and apparently can't determine what is code.
 
 
-` From Async Inn:
+ From Async Inn:
 
- namespace AsyncInn.Models.Services
- {
+        namespace AsyncInn.Models.Services
+        {
         public class HotelService : IHotel
         {
         private AsyncInnDbContext _context;
@@ -112,6 +112,5 @@ GitHub Markdown sucks and apparently can't determine what is code.
             _context.Hotels.Update(hotel);
             await _context.SaveChangesAsync();
         }
-    }
-}
-`
+       }
+     }
