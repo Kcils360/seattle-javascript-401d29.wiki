@@ -4,7 +4,7 @@ I learned a little about "cross-fetch" which, looks a lot like the Repository De
 
 From the reading:
 
-`    export function selectSubreddit(subreddit) {
+     export function selectSubreddit(subreddit) {
      return {
       type: SELECT_SUBREDDIT,
       subreddit
@@ -61,9 +61,6 @@ From the reading:
         }
       }
     }
-`
-
-GitHub Markdown sucks and apparently can't determine what is code.
 
 
  From Async Inn:
