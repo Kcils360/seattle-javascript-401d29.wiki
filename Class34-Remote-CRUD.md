@@ -2,9 +2,9 @@ Today's reading was pretty sparse, it was a small section from the Redux tutoria
 
 I learned a little about "cross-fetch" which, looks a lot like the Repository Design Pattern, we used this for the Services we created ASYNC INN in .NET.  It creates a library of functions that call actions based on the reducers in the Store.  This makes everything more modular and re-usable, which is nice, because now the action isn't dependant on the reducer.  You can replace the reducer without having to re-write your action creator. Neat!
 
-From the reading:
+`From the reading:
 
-`export function selectSubreddit(subreddit) {
+export function selectSubreddit(subreddit) {
   return {
     type: SELECT_SUBREDDIT,
     subreddit
@@ -60,13 +60,14 @@ export function fetchPostsIfNeeded(subreddit) {
       return dispatch(fetchPosts(subreddit))
     }
   }
-}`
+}
+`
 
 
 `From Async Inn:
 
-       namespace AsyncInn.Models.Services
-        {
+ namespace AsyncInn.Models.Services
+ {
         public class HotelService : IHotel
         {
         private AsyncInnDbContext _context;
@@ -110,4 +111,5 @@ export function fetchPostsIfNeeded(subreddit) {
             await _context.SaveChangesAsync();
         }
     }
-}`
+}
+`
